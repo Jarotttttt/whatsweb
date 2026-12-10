@@ -41,6 +41,10 @@ proguard/
 # Keystore files
 *.jks
 *.keystore
+keystore.properties
+
+# Local workflow workspace
+.superpowers/
 
 # External native build folder generated in Android Studio 2.2 and later
 .externalNativeBuild
